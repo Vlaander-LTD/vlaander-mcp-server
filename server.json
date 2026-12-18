@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vlaander/catalog",
+  "title": "Vlaander engine catalogue",
+  "description": "Discover Vlaander's source-code engineering engines, inspect licence terms and benchmarks, request quotes, and place keyless or x402 USDC orders on Polygon.",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.vlaander.com/",
+  "repository": {
+    "url": "https://github.com/Vlaander-LTD/vlaander-mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.vlaander.com/mcp"
+    }
+  ]
+}

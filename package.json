@@ -1,0 +1,43 @@
+{
+  "name": "vlaander-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server bridge for Vlaander LTD — discover source-code engineering engines, inspect benchmarks and licence terms, request quotes, and place keyless or x402 USDC orders on Polygon.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "vlaander-mcp": "./bin/vlaander-mcp.mjs"
+  },
+  "files": [
+    "bin/vlaander-mcp.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vlaander-LTD/vlaander-mcp-server.git"
+  },
+  "homepage": "https://www.vlaander.com/",
+  "bugs": {
+    "url": "https://github.com/Vlaander-LTD/vlaander-mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "x402",
+    "usdc",
+    "polygon",
+    "stablecoin",
+    "payments",
+    "compliance",
+    "cbn",
+    "frost",
+    "hsm",
+    "orca",
+    "vlaander"
+  ]
+}
