@@ -2,6 +2,8 @@
 
 [![Vlaander MCP connector](https://glama.ai/mcp/connectors/com.vlaander/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.vlaander/catalog)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Listed on MCP Collection](https://mcpcollection.com/badge/vlaander-engine-catalogue.svg)](https://mcpcollection.com/server/vlaander-engine-catalogue)
+[![Listed on mcp.tc](https://img.shields.io/badge/mcp.tc-Vlaander_Engine_Catalogue-0a7ea4.svg)](https://mcp.tc/i/vlaander-engine-catalogue)
 
 Official Model Context Protocol (MCP) server bridge for **[Vlaander LTD](https://www.vlaander.com/)** — discover Vlaander's 9 live source-code engineering engines, inspect reproducible benchmarks and licence terms, request quotes, and place keyless or instant **x402 USDC** orders on Polygon PoS.
 
@@ -9,6 +11,35 @@ Official Model Context Protocol (MCP) server bridge for **[Vlaander LTD](https:/
 - **Remote MCP endpoint (read-only catalogue):** `https://api.vlaander.com/mcp/catalog?src=github`
 - **REST API & OpenAPI:** `https://api.vlaander.com/v1/agent` · [openapi.json](https://api.vlaander.com/openapi.json)
 - **LLM & Agent docs:** [llms.txt](https://www.vlaander.com/llms.txt) · [catalog.json](https://www.vlaander.com/catalog.json) · [Trust & Proof](https://www.vlaander.com/trust/)
+
+---
+
+## Buy a Fintech Engine: Licence or Exclusive Buyout
+
+Three payment and compliance engines are offered either as a **perpetual, non-exclusive source-code licence** or as an **exclusive full-IP buyout**. Prices are in USD; Vlaander accepts **USDC on Polygon PoS**.
+
+| Engine | What it is | Non-exclusive licence | Exclusive full-IP buyout | Public proof | Product |
+| --- | --- | ---: | ---: | --- | --- |
+| **CNG**: cNGN Stablecoin Settlement Hub (C++23) | Internal clearing between member institutions, multilateral netting, and settlement of net positions on-chain and over Nigerian bank rails; ISO 20022 pain.001 ingest | $3,500 | $6,000 | None (no public proof repo) | [CNG](https://www.vlaander.com/products/cng/) |
+| **MOB**: Mobile Origin Transaction Router (Elixir, Rust, C++) | Stablecoin payments router: acknowledges a payment intent only after it is durable in a write-ahead log, refuses overload with an explicit 503 and Retry-After, routes across rails | $2,700 | $5,000 | [mob-proof](https://github.com/Vlaander-LTD/mob-proof) | [MOB](https://www.vlaander.com/products/mob/) |
+| **SOV**: Sovereign Compliance Gateway (C++20) | Attests where payment data is stored, seals each attestation in an RFC 6962 transparency log, and lets a supervisor check a record against a signed root | $2,400 | $4,500 | [sov-proof](https://github.com/Vlaander-LTD/sov-proof) | [SOV](https://www.vlaander.com/products/sov/) |
+| **3-Engine Bundle** (CNG + MOB + SOV) | All three fintech engines together | $8,600 (sum of licences) | $14,000 | See each engine above | [Products](https://www.vlaander.com/products/) |
+
+**Disclosures**
+- **CNG is pre-production.** It is sold as not for moving real money, settlement approvals are not yet cryptographically signed, and it has no public proof repo.
+- **SOV is a reference implementation**, not a production deployment. Its own notes say residency is taken as declared and the verifier does not require a witness signature.
+- **MOB's venue adapters** ship as mocks and reference implementations.
+- The proof repos contain the benchmark harness and workloads, a claims file that labels each claim as measured or stated, and an open-findings file. They do not contain the engine source, which is delivered under licence or buyout.
+
+**Exclusive buyout listings (MySaaSForSale)**
+- [CNG buyout](https://mysaasforsale.com/saas/cng-cngn-stablecoin-clearing-settlement-engine-cplusplus23)
+- [MOB buyout](https://mysaasforsale.com/saas/mob-mobile-origin-stablecoin-payments-router-elixir-rust-cpl)
+- [SOV buyout](https://mysaasforsale.com/saas/sov-sovereign-payment-data-residency-compliance-gateway-cplu)
+- [3-Engine Bundle buyout](https://mysaasforsale.com/saas/nigerian-stablecoin-fintech-payments-core-3-engine-bundle-cn)
+
+**Buy or enquire:** non-exclusive licences are sold on [www.vlaander.com/products](https://www.vlaander.com/products/) (USDC on Polygon). For an exclusive buyout, due-diligence questions, or a quote, email **[sales@vlaander.com](mailto:sales@vlaander.com)**. Agents can call the read-only `request_quote` tool on `https://api.vlaander.com/mcp/catalog` for a free 24-hour licence quote.
+
+**Directory listings:** [mcp.tc](https://mcp.tc/i/vlaander-engine-catalogue) · [MCP Collection](https://mcpcollection.com/server/vlaander-engine-catalogue) · [Glama](https://glama.ai/mcp/servers/Vlaander-LTD/vlaander-mcp-server)
 
 ---
 
